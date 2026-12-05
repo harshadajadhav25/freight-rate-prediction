@@ -4,6 +4,8 @@ with open(".gitignore", "w") as f:
 __pycache__/
 catboost_info/
 .venv/
+~$*
+*.tmp
 """)
 
-print(".gitignore created successfully")
+print(".gitignore updated successfully")
