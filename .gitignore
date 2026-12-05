@@ -1,0 +1,9 @@
+with open(".gitignore", "w") as f:
+    f.write("""data/
+.ipynb_checkpoints/
+__pycache__/
+catboost_info/
+.venv/
+""")
+
+print(".gitignore created successfully")
